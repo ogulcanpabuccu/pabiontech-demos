@@ -11,6 +11,7 @@ Sektörel örnek (demo) web siteleri. Her klasör bağımsız bir tek sayfa site
 | Spor Salonu | `spor-salonu/` | https://spor-salonu.demo.pabiontech.com |
 | Berber & Kuaför | `hairdesigner/` | https://hairdesigner.demo.pabiontech.com |
 | Emlak | `emlak/` | https://emlak.demo.pabiontech.com |
+| Freelancer Pazaryeri | `freelance/` | https://freelance.demo.pabiontech.com |
 
 ## Yapı
 
